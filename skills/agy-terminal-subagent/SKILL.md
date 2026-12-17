@@ -27,3 +27,5 @@ agy_delegate "$follow_up" "$model" "$effort" plan "$conversation_id"
 ```
 
 Set those variables to the task text and selection before running. Save the returned ID with the model, effort, mode, and working directory. On follow-up, reuse them unless the user requests a change; omit the ID for unrelated work. Give the runner longer than AGY’s timeout. Use the answer as the subagent result and verify any edits in the parent session.
+
+If the command is incompatible with your environment, adapt it to the available shell and JSON parser while preserving the model, effort, mode, and conversation ID.
